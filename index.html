@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Classes Reports – 2025–2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <div class="app-wrapper">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo-mark">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="url(#grad)"/>
+          <path d="M8 22V10l8 6 8-6v12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#22538D"/>
+              <stop offset="1" stop-color="#1a3f6f"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="header-text">
+        <span class="header-title">Amr Language School</span>
+        <span class="header-sub">Session Report Portal</span>
+      </div>
+    </header>
+
+    <!-- Form Card -->
+    <main class="form-card">
+
+      <!-- Progress Bar -->
+      <div class="progress-wrap">
+        <div class="progress-steps">
+          <div class="step active" data-step="1">
+            <div class="step-dot"><span>1</span></div>
+            <div class="step-label">Session Info</div>
+          </div>
+          <div class="step-line"></div>
+          <div class="step" data-step="2">
+            <div class="step-dot"><span>2</span></div>
+            <div class="step-label">Lesson Report</div>
+          </div>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <!-- Hero Text -->
+      <div class="form-hero">
+        <h1 class="form-title">Private Classes Reports <span class="year-badge">2025–2026</span></h1>
+        <p class="form-desc">Dear Teacher, please complete this report carefully after each session to help us track and improve each student's progress.</p>
+      </div>
+
+      <form id="reportForm" novalidate>
+
+        <!-- PAGE 1 -->
+        <div class="form-page active" id="page1">
+
+          <div class="fields-grid">
+
+            <!-- Teacher -->
+            <div class="field-group full">
+              <label class="field-label" for="teacher">Name of Teacher <span class="req">*</span></label>
+              <p class="field-hint">Please select your name accurately.</p>
+              <div class="select-wrap">
+                <select id="teacher" name="teacher" required>
+                  <option value="">Choose your name…</option>
+                  <option value="AmrE01 - Ms. Aynur - English">AmrE01 – Ms. Aynur – English</option>
+                  <option value="AmrE03 - Mr. Reza - English">AmrE03 – Mr. Reza – English</option>
+                  <option value="AmrE05 - Mr. Behzad - English">AmrE05 – Mr. Behzad – English</option>
+                  <option value="AmrE06 - Ms. Pardis - English">AmrE06 – Ms. Pardis – English</option>
+                  <option value="AmrE08 - Mr. Kian - English">AmrE08 – Mr. Kian – English</option>
+                  <option value="AmrE09 - Ms. Fareh - English">AmrE09 – Ms. Fareh – English</option>
+                  <option value="AmrE11 - Ms. Arzu - English">AmrE11 – Ms. Arzu – English</option>
+                  <option value="AmrE13 - Ms. Jessica - English">AmrE13 – Ms. Jessica – English</option>
+                  <option value="AmrE15 - Ms. Neda - German">AmrE15 – Ms. Neda – German</option>
+                  <option value="AmrE18 - Ms. Aynur - Russian">AmrE18 – Ms. Aynur – Russian</option>
+                  <option value="AmrE20 - Ms. Melisa - French">AmrE20 – Ms. Melisa – French</option>
+                  <option value="AmrS22 - Ms. Elizabeth - Spanish">AmrS22 – Ms. Elizabeth – Spanish</option>
+                  <option value="AmrS23 - Mr. Kian - Italian">AmrS23 – Mr. Kian – Italian</option>
+                  <option value="AmrS24 - Ms. Niki - English">AmrS24 – Ms. Niki – English</option>
+                </select>
+                <svg class="select-arrow" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="field-error" id="err-teacher">Please select your name.</div>
+            </div>
+
+            <!-- Student -->
+            <div class="field-group full">
+              <label class="field-label" for="student">Name of Student <span class="req">*</span></label>
+              <p class="field-hint">Please select your student accurately.</p>
+              <div class="select-wrap">
+                <select id="student" name="student" required>
+                  <option value="">Choose student…</option>
+                  <option>Amrm25001 - Rıdvan Taşlıtepe - English</option>
+                  <option>Amrf25002 - Sabriye-Sevgi - English</option>
+                  <option>Amrf25003 - Yasemin Kavran - English</option>
+                  <option>Amrm25004 - M. Ali Erol - English</option>
+                  <option>Amrf25005 - Fatma Beril Yılmaz - English</option>
+                  <option>Amrf25006 - Ayşen Özyurt - English</option>
+                  <option>Amrf25007 - Cennet Kiyran - English</option>
+                  <option>Amrf25008 - Esma Helvacı - English</option>
+                  <option>Amrf25009 - H. Nur Doğan - English</option>
+                  <option>Amrm25010 - Muhammet Safa Usta - English</option>
+                  <option>Amrm25011 - Mehmet Efe Günay - English</option>
+                  <option>Amrm25012 - SAİT ÇİFTÇİ - English</option>
+                  <option>Amrf25013 - Dila Kavran - English</option>
+                  <option>Amrm25014 - Okan Siyahlı - English</option>
+                  <option>Amrm25015 - Damla Derya - English</option>
+                  <option>Amrf25016 - Aysu Er - English</option>
+                  <option>Amrf25017 - Kaya İstektepe - English</option>
+                  <option>Amrm25018 - Zeynep Çetinkaya - English</option>
+                  <option>Amrf25019 - Jale Akbalçık - English</option>
+                  <option>Amrf25020 - Kadir Kiyran - English</option>
+                  <option>Amrm25021 - Eda Nur Şuheda - English</option>
+                  <option>Amrf25022 - Burak Gül - English</option>
+                  <option>Amrm25023 - Feryal Ela - English</option>
+                  <option>Amrf25024 - Berkan Kahvecioğlu - Spanish</option>
+                  <option>Amrm25025 - Defne Aydın - English</option>
+                  <option>Amrf25026 - Gülsen Senil Önüne - German</option>
+                  <option>Amrf25027 - Hüseyin Yaşar - German</option>
+                  <option>Amrf25028 - Ceylin Yeltekin - German</option>
+                  <option>Amrm25029 - Ömer Yeltekin - German</option>
+                  <option>Amr25030 - Miray Akkaya - German</option>
+                  <option>Amrm25031 - Can Kökdere - German</option>
+                  <option>Amrf25032 - PELİN MADEN - English</option>
+                  <option>Amrm25033 - Tarkan Doğan - English</option>
+                  <option>Amrf25034 - Emir-Cuma - English</option>
+                  <option>Amrf25035 - Sahra Nur Altınbaşak - English</option>
+                  <option>Amrm25036 - Ahmet-Harun - English</option>
+                  <option>Amrm25037 - Hilal Candan - English</option>
+                  <option>Amrf25038 - Simay Öztürk (66 almanca+ 24 ing) - English</option>
+                  <option>Amrm25039 - Gizem Hnm. - English</option>
+                  <option>Amrf25040 - Cihan Bayat - English</option>
+                  <option>Amrf25041 - Emir Tok - English</option>
+                  <option>Amrf25042 - Uğur Güngör - English</option>
+                  <option>Amrm25043 - Bilal Doğan - English</option>
+                  <option>Amrm25044 - M. Talha Aydın - English</option>
+                  <option>Amrm25045 - Ayşe Melek - English</option>
+                  <option>Amrm25046 - Merve Güngör - English</option>
+                  <option>Amrm25047 - Uğur Yılmaz - English</option>
+                  <option>Amrm25048 - Hamdard Bey - English</option>
+                  <option>Amrm25049 - Ahmet-Semih - Hilal - VIP GROUP - English</option>
+                  <option>Amrf25050 - ROZA SEZER - English</option>
+                  <option>Amrf25051 - AMER SANCAKTAR - Italian</option>
+                  <option>Amrm25052 - HAKKI KILINÇ - English</option>
+                  <option>Amrm25053 - SELEN ERYILMAZ - English</option>
+                  <option>Amrm25054 - BETÜL ACAR - English</option>
+                  <option>Amrf25055 - SUDE ŞAHİN (BAYKAR) - English</option>
+                  <option>Amr25056m - Mustafa Buğra Sezici - German</option>
+                  <option>Amrm25057 - Dehan İrem Yavuz - English</option>
+                  <option>Amrf25058 - ŞEYMA BALCI - English</option>
+                  <option>Amrf25059 - ŞEYMA BALCI - German</option>
+                  <option>Amrf25060 - BAGER Özbey - English</option>
+                  <option>Amrm25061 - HATİCE GÜLTEKİN - English</option>
+                  <option>Amrf25062 - AZRA GÜLDEN - English</option>
+                  <option>Amrf25063 - Berra Çelik - English</option>
+                  <option>Amrm25064 - EMRE YILMAZ - English</option>
+                  <option>Amrf25065 - ONUR ÖZELSARIOĞLU - English</option>
+                  <option>Amrf25066 - KEREM KOYUNCU - English</option>
+                  <option>Amrf25067 - ZEYNEP YAREN KORT - English</option>
+                  <option>Amrm25068 - NESLİHAN BULUT - English</option>
+                  <option>Amrm25069 - YUSUF BAHA ÇELİK - SÜRE BİTTİ - English</option>
+                  <option>Amrm25070 - MUHHAREM ÜÇKARDEŞLER - SÜRE BİTTİ - English</option>
+                  <option>Amrf25071 - ZERRİN VE CENK KILIÇ KY - English</option>
+                  <option>Amrf25072 - MERYEM-FATMA-YUNUS KARLI - VIP GROUP - English</option>
+                  <option>Amrm25073 - DEVRIM BOLAT - English</option>
+                  <option>Amrm25074 - Ecrin GÖKTÜRK - English</option>
+                  <option>Amrm25075 - Yigit Efe Dalyan - English</option>
+                  <option>Amrf25076 - RUMEYSA ACAR - English</option>
+                  <option>Amrm25077 - Yagiz Cem - English</option>
+                  <option>Amrm25078 - Doruk Şahin - German</option>
+                  <option>Amrf25079 - Meryem Karabağ - English</option>
+                  <option>Amrm25080 - Serhatkan Yüksel - English</option>
+                  <option>Amrm25081 - Deniz Berk Karagülle - English</option>
+                  <option>Amrf25082 - Naz Kutlar - German</option>
+                  <option>Amrm25083 - Barış Güneş Erkol - English</option>
+                  <option>Amrm25084 - Süleyman Topaloğlu - English</option>
+                  <option>Amrm25085 - Sertan Şen - English</option>
+                  <option>Amrm25086 - ESRA-MEHMET-MUSA VIP BAYKAR - English</option>
+                  <option>Amrm25087 - MEHMET ŞUNGUR - English</option>
+                  <option>Amrm25088 - ÇAĞAN and KÜTAY - English</option>
+                  <option>Amrm25089 - MOCK Exam - English</option>
+                  <option>Amrm25090 - Vedat Eren Erdener - English</option>
+                  <option>Amrm25091 - Muharrem Rzayev - English</option>
+                  <option>Amrm25092 - Ahmet Korkmaz - English</option>
+                  <option>Amrm25093 - Didem Paker - English</option>
+                  <option>Amrm25094 - Berat Emanet - English</option>
+                  <option>Amrm25095 - Nurgul Rzayev - English</option>
+                  <option>Amrm25096 - Muhammed Bıçakçı - English</option>
+                  <option>Amrm25097 - Nader Khadıvzad ve Farzaneh Khadıvzad - Turkish</option>
+                  <option>Amrm25098 - Elif Serra Yüce - German</option>
+                  <option>Amrm25099 - Banu Karaalioğlu - English</option>
+                  <option>Amrm25100 - Arel Sırmabıyıkoğlu - French</option>
+                  <option>Amrm25101 - Seren Ay Erkek - English</option>
+                  <option>Amrm25102 - Emirhan-Kerem VIP BAYKAR - English</option>
+                  <option>Amrm25103 - Derin Bay - English</option>
+                  <option>Amrm25104 - Emir Arkın-Elif Sahra - English</option>
+                  <option>Amrm25105 - HASAN BASRI ÖZDAMAR - English</option>
+                  <option>Amrm25106 - Kıvanç Çelebi - English</option>
+                  <option>Amrm25107 - İsmail-Batın - English</option>
+                  <option>Amrm25108 - Speaking Club - English</option>
+                  <option>Amrm25109 - AYTEN PİLAVCI - English</option>
+                  <option>Amrm25110 - KİYARAD KARABAĞLI - English</option>
+                  <option>Amrm25111 - Sinan Çevik - English</option>
+                  <option>Amrm25112 - Ela Ektiren - English</option>
+                  <option>Amrm25113 - Selahattin Arda Adatepe - English</option>
+                  <option>Amrm25114 - Elmas Ayşen Özyurt - English</option>
+                  <option>Amrm25115 - BERRİN KARABEKİR - Italian</option>
+                  <option>Amrm25116 - ZEYNEP BEREN TANSEL - English</option>
+                  <option>Amrm25117 - MUHAMMED KAAN IŞIK - Arabic</option>
+                  <option>Amrm25118 - HARMANCIOĞLU ITALIAN VIP GROUP - Italian</option>
+                  <option>Amrm25119 - ASLI ERALP - English</option>
+                  <option>Amrm25120 - ZEHRA CEYLİN AYDOĞDU - Spanish</option>
+                  <option>Amrm25121 - CEREN DARKILIÇ - German</option>
+                  <option>Amrm25122 - EFE ASLAN VE EGE ASLAN - English</option>
+                  <option>Amrm25123 - Belgin Karabekir - English</option>
+                  <option>Amrm25125 - Ezgi öztürk - English</option>
+                  <option>Amrm25126 - Melek Oruç - English</option>
+                  <option>Amrm25127 - ÇINAR İSMET ATALAY - German</option>
+                  <option>Amrm25128 - EGEMEN AKDOĞAN - English</option>
+                  <option>Amrm25129 - Cansu Şafak - German</option>
+                  <option>Amrm25130 - Cem Kurum - English</option>
+                  <option>Amrm25131 - Hulusi Berat Emanet - English</option>
+                  <option>Amrm25132 - Adnan DOĞAN - Italian</option>
+                  <option>Amrm25133 - MELTEM GÜL, ALMANCA 3 KUR VIP - German</option>
+                  <option>Amrm25134 - Burçin Çevik - English</option>
+                  <option>Amrm25135 - Serkan Altın - English</option>
+                  <option>Amrm25136 - Mahsun SONĞUR - English</option>
+                  <option>Amrm25137 - Gürkan Çakmak - English</option>
+                  <option>Amrm25138 - Burak Güngör - English</option>
+                  <option>Amrm25139 - EZGİ HIRA - English</option>
+                  <option>Amrm25140 - Elif Emek - English</option>
+                </select>
+                <svg class="select-arrow" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="field-error" id="err-student">Please select a student.</div>
+            </div>
+
+            <!-- Date -->
+            <div class="field-group">
+              <label class="field-label" for="date">Date <span class="req">*</span></label>
+              <p class="field-hint">Please select the date accurately.</p>
+              <div class="input-wrap">
+                <input type="date" id="date" name="date" required />
+              </div>
+              <div class="field-error" id="err-date">Please select a date.</div>
+            </div>
+
+            <!-- Class Time -->
+            <div class="field-group">
+              <label class="field-label" for="classTime">Class Time <span class="req">*</span></label>
+              <p class="field-hint">Please select your class time accurately.</p>
+              <div class="input-wrap">
+                <input type="time" id="classTime" name="classTime" required />
+              </div>
+              <div class="field-error" id="err-classTime">Please select a class time.</div>
+            </div>
+
+            <!-- Level -->
+            <div class="field-group">
+              <label class="field-label" for="level">Level <span class="req">*</span></label>
+              <p class="field-hint">Please select the level accurately.</p>
+              <div class="select-wrap">
+                <select id="level" name="level" required>
+                  <option value="">Choose level…</option>
+                  <optgroup label="Adult">
+                    <option>A1 Adult</option>
+                    <option>A2 Adult</option>
+                    <option>B1 Adult</option>
+                    <option>B2 Adult</option>
+                    <option>C1 Adult</option>
+                    <option>C2 Adult</option>
+                  </optgroup>
+                  <optgroup label="Exam Prep">
+                    <option>IELTS Preparation</option>
+                    <option>TOEFL Preparation</option>
+                    <option>SAT Preparation</option>
+                    <option>YDS Preparation</option>
+                    <option>YOKDIL Preparation</option>
+                    <option>PTE Preparation</option>
+                  </optgroup>
+                  <optgroup label="Teenglish">
+                    <option>A1.1 Teenglish</option>
+                    <option>A1.2 Teenglish</option>
+                    <option>A1.3 Teenglish</option>
+                    <option>A2.1 Teenglish</option>
+                    <option>A2.2 Teenglish</option>
+                    <option>A2.3 Teenglish</option>
+                    <option>B1.1 Teenglish</option>
+                    <option>B1.2 Teenglish</option>
+                    <option>B1.3 Teenglish</option>
+                  </optgroup>
+                  <optgroup label="German">
+                    <option>A1.1 German</option>
+                    <option>A1.2 German</option>
+                    <option>A2.1 German</option>
+                    <option>A2.2 German</option>
+                    <option>B1.1 German</option>
+                    <option>B1.2 German</option>
+                  </optgroup>
+                  <optgroup label="Other">
+                    <option>Mock Exam</option>
+                    <option>Speaking Club</option>
+                  </optgroup>
+                </select>
+                <svg class="select-arrow" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="field-error" id="err-level">Please select a level.</div>
+            </div>
+
+            <!-- Classroom -->
+            <div class="field-group">
+              <label class="field-label" for="classroom">Classroom <span class="req">*</span></label>
+              <p class="field-hint">Face-to-face classroom or Online.</p>
+              <div class="select-wrap">
+                <select id="classroom" name="classroom" required>
+                  <option value="">Choose classroom…</option>
+                  <option>Paris</option>
+                  <option>Berlin</option>
+                  <option>Amsterdam</option>
+                  <option>Moscow</option>
+                  <option>London</option>
+                  <option>Pekin</option>
+                  <option>Madrid</option>
+                  <option>Washington</option>
+                  <option>Online</option>
+                </select>
+                <svg class="select-arrow" viewBox="0 0 20 20" fill="none"><path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="field-error" id="err-classroom">Please select a classroom.</div>
+            </div>
+
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn-next" id="nextBtn">
+              Continue to Lesson Report
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="form-page" id="page2">
+
+          <!-- Summary chip -->
+          <div class="session-summary" id="sessionSummary"></div>
+
+          <div class="fields-grid">
+
+            <!-- Topics Covered -->
+            <div class="field-group full">
+              <label class="field-label" for="topics">Topics / Units Covered in This Session <span class="req">*</span></label>
+              <p class="field-hint">Describe what was taught during this session (e.g. Unit 4, past simple, reading comprehension).</p>
+              <textarea id="topics" name="topics" rows="3" placeholder="e.g. Unit 5 – Past Perfect, reading exercise p.82, pronunciation drills…" required></textarea>
+              <div class="field-error" id="err-topics">This field is required.</div>
+            </div>
+
+            <!-- Homework Assigned -->
+            <div class="field-group full">
+              <label class="field-label" for="homework">Homework Assigned <span class="req">*</span></label>
+              <p class="field-hint">List any homework or tasks given to the student.</p>
+              <textarea id="homework" name="homework" rows="3" placeholder="e.g. Workbook p.45–46, write a short paragraph about…" required></textarea>
+              <div class="field-error" id="err-homework">This field is required.</div>
+            </div>
+
+            <!-- Student Performance -->
+            <div class="field-group full">
+              <label class="field-label" for="performance">Student Performance & Participation <span class="req">*</span></label>
+              <p class="field-hint">How did the student perform during this session? Note strengths and areas for improvement.</p>
+              <textarea id="performance" name="performance" rows="3" placeholder="e.g. Active participation, struggled with grammar, excellent vocabulary…" required></textarea>
+              <div class="field-error" id="err-performance">This field is required.</div>
+            </div>
+
+            <!-- Additional Notes -->
+            <div class="field-group full">
+              <label class="field-label" for="notes">Additional Notes / Next Session Plan</label>
+              <p class="field-hint">Any other observations or plan for the next session (optional).</p>
+              <textarea id="notes" name="notes" rows="3" placeholder="e.g. Student requested more speaking practice. Next session: Unit 6…"></textarea>
+            </div>
+
+          </div>
+
+          <div class="form-actions two-col">
+            <button type="button" class="btn-back" id="backBtn">
+              <svg viewBox="0 0 20 20" fill="none"><path d="M16 10H4M10 4L4 10l6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Back
+            </button>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-text">Submit Report</span>
+              <span class="btn-loader" hidden>
+                <svg class="spin" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-dasharray="40" stroke-dashoffset="10"/></svg>
+              </span>
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none"><path d="M3 10l5 5L17 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+
+        </div>
+
+      </form>
+
+      <!-- Success Screen -->
+      <div class="success-screen" id="successScreen" hidden>
+        <div class="success-icon">
+          <svg viewBox="0 0 60 60" fill="none">
+            <circle cx="30" cy="30" r="28" stroke="url(#sg)" stroke-width="3"/>
+            <path d="M18 30l8 8 16-16" stroke="#22538D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="sg" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22538D"/>
+                <stop offset="1" stop-color="#3b82f6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h2 class="success-title">Report Submitted!</h2>
+        <p class="success-msg">Thank you for taking the time to think through the items carefully and write down your thoughts honestly. Your report has been recorded successfully.</p>
+        <button type="button" class="btn-another" id="anotherBtn">Submit Another Report</button>
+      </div>
+
+    </main>
+
+    <footer class="app-footer">
+      <p>© 2025–2026 Amr Language School · Session Report Portal</p>
+    </footer>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
